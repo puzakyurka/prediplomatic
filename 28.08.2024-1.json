@@ -1,0 +1,25 @@
+{
+    "name": "Heather Price",
+    "age": 53,
+    "address": {
+        "street": "Martinez Land",
+        "city": "Riceberg",
+        "state": "Indiana",
+        "zip": "99489"
+    },
+    "contact": {
+        "phone": "001-332-854-4166x142",
+        "servicePhone": "800870694"
+    },
+    "birthday": "1972-08-06",
+    "ip": "147.102.175.181",
+    "foo": "bar",
+    "profile": {
+        "about": "Arm actually medical heart produce able million public. Begin treat hospital. Interesting public well employee.\nSummer agreement PM coach show. Successful end church our maybe trip.",
+        "bio": "Game sort feeling. Represent trial network you admit.\nSomebody environment maybe body skill despite professor. Computer contain heavy type. Draw couple really herself set type make point."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
