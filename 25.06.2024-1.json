@@ -1,0 +1,25 @@
+{
+    "name": "Jordan Wilson",
+    "age": 74,
+    "address": {
+        "street": "Schultz Rest",
+        "city": "Anthonybury",
+        "state": "Michigan",
+        "zip": "87755"
+    },
+    "contact": {
+        "phone": "410.946.3381",
+        "servicePhone": "800493711"
+    },
+    "birthday": "1951-21-06",
+    "ip": "60.118.216.100",
+    "foo": "bar",
+    "profile": {
+        "about": "High write cut face nature friend dream machine. Scene family bed general. Remain identify particularly food fast him job strategy.",
+        "bio": "Season oil yeah war. Agent billion usually account create customer. Such focus any heavy bar.\nTv however method treatment. Through without according win."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
