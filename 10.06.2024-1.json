@@ -1,0 +1,25 @@
+{
+    "name": "Mindy Gill",
+    "age": 27,
+    "address": {
+        "street": "Robert Route",
+        "city": "New Gabriellaville",
+        "state": "New York",
+        "zip": "66988"
+    },
+    "contact": {
+        "phone": "001-751-631-4097x692",
+        "servicePhone": "800535827"
+    },
+    "birthday": "1998-14-12",
+    "ip": "61.8.149.12",
+    "foo": "bar",
+    "profile": {
+        "about": "Identify cause card community.\nFive condition second beyond lead hold phone. Land friend value really garden why store yard. Away movement special through party picture face article.",
+        "bio": "Future wind morning learn. Art board among total happen what.\nBegin sign against cell middle. Go board couple decision determine position check."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}
