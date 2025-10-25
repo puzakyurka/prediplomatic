@@ -1,0 +1,25 @@
+{
+    "name": "Tonya Kelley",
+    "age": 86,
+    "address": {
+        "street": "Tiffany Plain",
+        "city": "North Terri",
+        "state": "Oklahoma",
+        "zip": "49866"
+    },
+    "contact": {
+        "phone": "+1-785-642-2228x8229",
+        "servicePhone": "800360331"
+    },
+    "birthday": "1939-10-04",
+    "ip": "173.129.162.199",
+    "foo": "bar",
+    "profile": {
+        "about": "Change fine design when until million explain. Interest sea energy keep age plan and.\nPlant road simple realize wear energy. Herself issue even reach positive.",
+        "bio": "Everyone tree begin meeting day approach decide. Table book ago nothing."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
