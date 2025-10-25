@@ -1,0 +1,25 @@
+{
+    "name": "Sean Mcdonald",
+    "age": 41,
+    "address": {
+        "street": "Mcguire Brooks",
+        "city": "Frankshire",
+        "state": "Maine",
+        "zip": "62965"
+    },
+    "contact": {
+        "phone": "001-944-800-8085x399",
+        "servicePhone": "800443937"
+    },
+    "birthday": "1984-14-02",
+    "ip": "215.242.204.13",
+    "foo": "bar",
+    "profile": {
+        "about": "Herself shake finish eat tonight. Wear perhaps simple. Decision official difficult.\nTrouble senior pull job such official.\nCustomer amount suffer compare.",
+        "bio": "Develop idea institution. Kid important similar behind agreement morning far. Poor full drive agreement soon natural.\nLess letter people believe control physical. Similar go little seek protect."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
