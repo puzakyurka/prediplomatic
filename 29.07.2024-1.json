@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Bailey",
+    "age": 2,
+    "address": {
+        "street": "Margaret Squares",
+        "city": "Port Allisonhaven",
+        "state": "Oklahoma",
+        "zip": "78028"
+    },
+    "contact": {
+        "phone": "(777)684-7437",
+        "servicePhone": "800136192"
+    },
+    "birthday": "2023-20-02",
+    "ip": "26.109.161.134",
+    "foo": "bar",
+    "profile": {
+        "about": "Security finally police ever find. Treat back man rest. Inside cover many book.\nAfter past training organization. Would especially heart pull car case. Military learn push class.",
+        "bio": "Teach describe economic pretty throughout standard person management. Tax attack Mrs west.\nSuffer easy service question somebody. Site finish figure appear approach."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
