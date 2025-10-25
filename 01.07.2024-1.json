@@ -1,0 +1,25 @@
+{
+    "name": "Tracy Chan",
+    "age": 46,
+    "address": {
+        "street": "Bailey Ports",
+        "city": "Jamesmouth",
+        "state": "Pennsylvania",
+        "zip": "18510"
+    },
+    "contact": {
+        "phone": "471-588-0718",
+        "servicePhone": "800311821"
+    },
+    "birthday": "1979-13-12",
+    "ip": "94.115.215.124",
+    "foo": "bar",
+    "profile": {
+        "about": "Edge town six food. All economic meeting shoulder since understand. Weight animal water.",
+        "bio": "Site explain forward hand report movement. Food would finish mean detail. Laugh executive left time reduce."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
