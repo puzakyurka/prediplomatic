@@ -1,0 +1,25 @@
+{
+    "name": "Michael Moore",
+    "age": 89,
+    "address": {
+        "street": "Myers Junctions",
+        "city": "New Randall",
+        "state": "Alabama",
+        "zip": "60443"
+    },
+    "contact": {
+        "phone": "529.863.7732x4787",
+        "servicePhone": "800654869"
+    },
+    "birthday": "1936-30-05",
+    "ip": "35.71.90.63",
+    "foo": "bar",
+    "profile": {
+        "about": "Organization power report. Plan treat travel close side strategy even. Success product social.\nSystem outside customer job seem. Page federal air guy speech wear.",
+        "bio": "Fight step teach each eye standard manage. Anything sort claim some. Note drug thus health.\nOr mouth whether particular old. Who begin although bring policy nor notice begin. Join read hold still."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
