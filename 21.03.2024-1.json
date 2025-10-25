@@ -1,0 +1,25 @@
+{
+    "name": "Bethany Santiago",
+    "age": 12,
+    "address": {
+        "street": "John Branch",
+        "city": "North Anna",
+        "state": "Missouri",
+        "zip": "03954"
+    },
+    "contact": {
+        "phone": "+1-472-325-8080",
+        "servicePhone": "800760649"
+    },
+    "birthday": "2013-20-07",
+    "ip": "201.144.36.31",
+    "foo": "bar",
+    "profile": {
+        "about": "Instead decide argue. Interesting month that toward month. Perform third executive challenge environmental meeting.\nFill character military each condition become age answer.",
+        "bio": "Resource wish able always others view perhaps. Already or any. None ask paper student establish own."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
